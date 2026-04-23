@@ -1,0 +1,36 @@
+{
+  "product": "AutoStream",
+  "tagline": "Automated video editing tools for content creators",
+  "plans": [
+    {
+      "name": "Basic",
+      "price_monthly": 29,
+      "videos_per_month": 10,
+      "max_resolution": "720p",
+      "features": [
+        "basic editing",
+        "720p export",
+        "10 videos/month"
+      ],
+      "support": "email only"
+    },
+    {
+      "name": "Pro",
+      "price_monthly": 79,
+      "videos_per_month": "unlimited",
+      "max_resolution": "4K",
+      "features": [
+        "unlimited videos",
+        "4K export",
+        "AI captions",
+        "priority rendering"
+      ],
+      "support": "24/7 live support"
+    }
+  ],
+  "policies": {
+    "refund_policy": "No refunds after 7 days of purchase",
+    "support_policy": "24/7 support is available exclusively on the Pro plan",
+    "trial": "14-day free trial available on all plans"
+  }
+}
